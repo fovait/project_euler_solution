@@ -1,3 +1,6 @@
-# Project Euler Solution
+# Project Euler Solutions
 
+---
 
+| Number | URL | Answer | C++ |
+| :-: | :-: | :-: | :-: |
