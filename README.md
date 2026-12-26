@@ -9,3 +9,4 @@
 | 3 | [Largest Prime Factor](https://projecteuler.net/problem=3) | 6857 | [cpp](/solutions/3/main.cpp) |
 | 4 | [Largest Palindrome Product](https://projecteuler.net/problem=4) | 906609 | [cpp](solutions/4/main.cpp)
 | 5 | [Smallest Multiple](https://projecteuler.net/problem=5) | 232792560 | [cpp](/solutions/5/main.cpp)
+| 6 | [Sum Square Difference](https://projecteuler.net/problem=6) | 25164150 | [cpp](/solutions/6/main.cpp) |
