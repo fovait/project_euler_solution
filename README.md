@@ -11,3 +11,4 @@
 | 5 | [Smallest Multiple](https://projecteuler.net/problem=5) | 232792560 | [cpp](/solutions/5/main.cpp)
 | 6 | [Sum Square Difference](https://projecteuler.net/problem=6) | 25164150 | [cpp](/solutions/6/main.cpp) |
 | 7 | [10 001st Prime](https://projecteuler.net/problem=7) | 104743 | [cpp](/solutions/7/main.cpp) |
+| 8 | [Largest Product in a Series](https://projecteuler.net/problem=8) | 23514624000 | [cpp](/solutions/8/main.cpp)
