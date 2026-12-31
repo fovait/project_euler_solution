@@ -14,3 +14,4 @@
 | 8 | [Largest Product in a Series](https://projecteuler.net/problem=8) | 23514624000 | [cpp](/solutions/8/main.cpp)
 | 9 | [Special Pythagorean Triplet](https://projecteuler.net/problem=9) | 31875000 | [cpp](/solutions/9/main.cpp) |
 | 10 | [Summation of Primes](https://projecteuler.net/problem=10) | 142913828922 | [cpp](/solutions/10/main.cpp)
+| 11 | [Largest Product in a Grid](https://projecteuler.net/problem=11) | 70600674 | [cpp](/solutions/11/main.cpp) |
