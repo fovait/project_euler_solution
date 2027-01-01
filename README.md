@@ -15,3 +15,4 @@
 | 9 | [Special Pythagorean Triplet](https://projecteuler.net/problem=9) | 31875000 | [cpp](/solutions/9/main.cpp) |
 | 10 | [Summation of Primes](https://projecteuler.net/problem=10) | 142913828922 | [cpp](/solutions/10/main.cpp)
 | 11 | [Largest Product in a Grid](https://projecteuler.net/problem=11) | 70600674 | [cpp](/solutions/11/main.cpp) |
+| 12 | [Highly Divisible Triangular Number](https://projecteuler.net/problem=12) | 76576500 | [cpp](/solutions/12/main.cpp) |
